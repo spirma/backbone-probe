@@ -18,7 +18,7 @@ const THEME_OVERRIDE = 'mmwx-probe-theme-override'
 export const NEZHA_MODE_KEY = 'jiwo-nezha-mode'
 let runtimeBackground: ProbeBackgroundAppearance | undefined
 let runtimeDefaultTheme: string | undefined =
-  (import.meta as unknown as { env?: Record<string, string | undefined> }).env?.VITE_DEFAULT_THEME?.trim() || undefined
+  (import.meta as unknown as { env?: Record<string, string | undefined> }).env?.VITE_DEFAULT_THEME?.trim() || 'luminaplus'
 function safeAdminUrl(value: unknown): string | null {
   if (typeof value !== 'string') return null
   const raw = value.trim()
